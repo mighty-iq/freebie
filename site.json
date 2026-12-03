@@ -1,0 +1,39 @@
+{
+  "previzualizare": true,
+  "adresaSite": "https://mighty-iq.github.io/freebie",
+  "creator": {
+    "nume": "Alex Uzun",
+    "handle": "_alexuzun",
+    "instagram": "https://www.instagram.com/_alexuzun/",
+    "poza": "",
+    "tagline": "DE COMPLETAT: Ghiduri scurte despre cum scrii cu AI, fără să sune a AI.",
+    "descriere": "DE COMPLETAT: Două, trei rânduri despre Alex, în vocea lui: cu cine lucrează, de când și de ce face ghidurile astea.",
+    "dovezi": []
+  },
+  "webinar": {
+    "afisat": true,
+    "titlu": "DE COMPLETAT: Cum faci AI-ul să scrie *ca tine*",
+    "descriere": "DE COMPLETAT: Un rând despre ce vede omul în webinar și cu ce pleacă.",
+    "puncte": [
+      "DE COMPLETAT: primul lucru pe care îl arăți live",
+      "DE COMPLETAT: al doilea lucru",
+      "DE COMPLETAT: al treilea lucru"
+    ],
+    "data": "",
+    "durata": "",
+    "linkInscriere": ""
+  },
+  "newsletter": {
+    "titlu": "Următorul ghid, *direct pe email*",
+    "descriere": "Îți scriu când apare un ghid nou. Fără spam. Te dezabonezi cu un click.",
+    "buton": "Abonează-mă",
+    "actiuneFormular": "",
+    "campEmail": "email",
+    "campSursa": "",
+    "campuriAscunse": {}
+  },
+  "legal": {
+    "operator": "",
+    "emailContact": ""
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "titlu": "2 texte intră. *5 reguli ies.*",
+  "eticheta": "REGULI · mic ghid",
+  "promisiune": "Un prompt care îți scoate regulile din ce ai corectat deja.",
+  "durata": "2 minute",
+  "data": "2026-12-03",
+  "numePdf": "reguli-alexuzun.pdf",
+  "deCopiat": {
+    "dupaPagina": 2,
+    "titlu": "Promptul, gata de copiat",
+    "buton": "Copiază promptul",
+    "text": "Mai jos ai două texte: postarea scrisă de tine și varianta pe care am postat-o eu. Găsește fiecare schimbare făcută de mine. Pentru fiecare, scrie o regulă: ce să nu mai faci, ce să faci în loc și un exemplu din textul meu. Dă-mi cel mult 5 reguli, cele mai importante primele.\n\n[CE MI-A DAT AI-UL]\n\n[CE AM POSTAT EU]"
+  },
+  "pagini": [
+    {
+      "fisier": "pagini/1.webp",
+      "latime": 1080,
+      "inaltime": 1920,
+      "alt": "2 minute @_ A L E X U Z U N REGULI · MIC GHID Ai deja corecturile făcute. 2 texte intră. 5 reguli ies. Un prompt care îți scoate regulile din ce ai corectat deja. Ce ți-a dat AI-ul text 1 Ce ai postat tu text 2 ↓ ✓ Primele tale 5 reguli SCROLL ↓"
+    },
+    {
+      "fisier": "pagini/2.webp",
+      "latime": 1080,
+      "inaltime": 1920,
+      "alt": "PA S U L 1 / 3 Copiază-l. Mai jos ai două texte: postarea scrisă de tine și varianta pe care am postat-o eu. Găsește fiecare schimbare făcută de mine. Pentru fiecare, scrie o regulă: ce să nu mai faci, ce să faci în loc și un exemplu din textul meu. Dă-mi cel mult 5 reguli, cele mai importante primele. [CE MI-A DAT AI-UL] [CE AM POSTAT EU] Îl ai și ca text în mesajul din DM, ca să-l copiezi ușor."
+    },
+    {
+      "fisier": "pagini/3.webp",
+      "latime": 1080,
+      "inaltime": 1920,
+      "alt": "PA S U L 2 / 3 Lipește cele 2 texte. [CE MI-A DAT AI-UL] Din conversația veche cu AI-ul. „Descoperă 5 strategii esențiale pentru retenția angajaților.” [CE AM POSTAT EU] De pe profilul tău. „Ți-a plecat cel mai bun om. Și ai aflat ultimul.” Merge orice postare pe care ai corectat-o înainte s-o publici."
+    },
+    {
+      "fisier": "pagini/4.webp",
+      "latime": 1080,
+      "inaltime": 1920,
+      "alt": "PA S U L 3 / 3 Uite ce primești. 1 Hook-ul nu anunță o listă. Pornește de la o scenă pe care clientul a trăit-o. 2 Fără „descoperă”, „esențial”, „strategii”. 3 Propoziții scurte. Vorbește cu un singur om. + încă 2 Exemplu pe un consultant HR. Ale tale ies din corecturile tale."
+    },
+    {
+      "fisier": "pagini/5.webp",
+      "latime": 1080,
+      "inaltime": 1920,
+      "alt": "@_ A L E X U Z U N Ai primele 5 reguli. ✓ Copiază promptul ✓ Lipește cele 2 texte ✓ Pune regulile deasupra următoarei cereri Scrie-mi în DM: REGULI + câte ți-au ieșit și îți spun care e următorul pas."
+    }
+  ]
+}
